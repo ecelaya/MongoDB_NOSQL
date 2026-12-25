@@ -42,12 +42,13 @@ covering data import, transformation, CRUD operations, and aggregation pipelines
 ## Repository contents
 
 - `codigo_eloy.js` — full query and transformation script
-- `NOSQL_Practica_Eloy.pdf` — full report with outputs and analysis *(Spanish, PDF)*
+- `NOSQL Práctica_Eloy.pdf` — full report with outputs and analysis *(Spanish, PDF)*
 
 ## Dataset
 
-Source: [Crunchbase companies dataset](https://github.com/mongodb-js/datasets)
-(18,801 documents — not included in this repo due to size)
+Crunchbase companies dataset (18,801 documents), not included in this repo due to its size.
+A public copy is available as `companies.json` in
+[mongodb-json-files](https://github.com/ozlerhakan/mongodb-json-files/tree/master/datasets).
 
 ## Academic context
 
